@@ -28,9 +28,9 @@ Publish the website in the LocalHost.
 ## PROGRAM :
         <!DOCTYPE html>
         <html lang="en">
-            <head>
-                <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <head>
+        <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Student Timetable</title>
 
@@ -86,13 +86,13 @@ Publish the website in the LocalHost.
             margin-top: 40px;
         }
     </style>
-</head>
+        </head>
 
-<body>
+        <body>
 
 <!-- Navigation Bar -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
 
         <a class="navbar-brand fw-bold" href="#">
             Student Timetable
@@ -122,10 +122,10 @@ Publish the website in the LocalHost.
 
         </div>
     </div>
-</nav>
+        </nav>
 
 <!-- Main Content -->
-<div class="container my-4" id="home">
+        <div class="container my-4" id="home">
 
     <!-- Header Section -->
     <div class="page-header text-center mb-4">
@@ -313,10 +313,10 @@ Publish the website in the LocalHost.
         </div>
     </section>
 
-</div>
+        </div>
 
 <!-- Footer -->
-<footer class="text-center">
+        <footer class="text-center">
 
     <div class="container">
         <h5>Student Timetable</h5>
@@ -330,14 +330,14 @@ Publish the website in the LocalHost.
         </p>
     </div>
 
-</footer>
+        </footer>
 
-<!-- Bootstrap JavaScript -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-</script>
+        <!-- Bootstrap JavaScript -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+        </script>
 
-</body>
-</html>
+        </body>
+        </html>
 
 
 ## OUTPUT:
